@@ -1,0 +1,4 @@
+Model,Accuracy (%),F1-Score (%)
+Naive Bayes,72.41,72
+Logistic Regression,75.97,76
+SVM,77.99,78
